@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Station capacity versus demand">
+<rect width="880" height="460" fill="#04121f"/>
+<text x="40" y="46" font-family="monospace" font-size="23" font-weight="700" fill="#e0f2fe">ARA 1226 — Capacity per station (units/hour)</text>
+<text x="40" y="110" font-family="monospace" font-size="16" fill="#bae6fd">Cutting</text>
+<rect x="190" y="84" width="376.3" height="36" rx="10" fill="#38bdf8"/>
+<text x="578.3" y="110" font-family="monospace" font-size="15" fill="#e0f2fe">145.7/h</text>
+<text x="40" y="178" font-family="monospace" font-size="16" fill="#bae6fd">Welding</text>
+<rect x="190" y="152" width="266.0" height="36" rx="10" fill="#38bdf8"/>
+<text x="468.0" y="178" font-family="monospace" font-size="15" fill="#e0f2fe">103.0/h</text>
+<text x="40" y="246" font-family="monospace" font-size="16" fill="#bae6fd">Painting</text>
+<rect x="190" y="220" width="127.9" height="36" rx="10" fill="#fb7185"/>
+<text x="329.9" y="246" font-family="monospace" font-size="15" fill="#e0f2fe">49.5/h  BOTTLENECK</text>
+<text x="40" y="314" font-family="monospace" font-size="16" fill="#bae6fd">Assembly</text>
+<rect x="190" y="288" width="584.2" height="36" rx="10" fill="#38bdf8"/>
+<text x="786.2" y="314" font-family="monospace" font-size="15" fill="#e0f2fe">226.2/h</text>
+<text x="40" y="382" font-family="monospace" font-size="16" fill="#bae6fd">Inspection</text>
+<rect x="190" y="356" width="600.0" height="36" rx="10" fill="#38bdf8"/>
+<text x="802.0" y="382" font-family="monospace" font-size="15" fill="#e0f2fe">232.3/h</text>
+<line x1="345.0" y1="70" x2="345.0" y2="430" stroke="#facc15" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="353.0" y="66" font-family="monospace" font-size="15" fill="#facc15">demand 60/h</text>
+</svg>

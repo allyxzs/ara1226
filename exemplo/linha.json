@@ -1,0 +1,11 @@
+{
+  "demand_per_hour": 60,
+  "shift_hours": 8,
+  "stations": [
+    {"name": "Cutting", "cycle_s": 45, "machines": 2, "availability_pct": 92, "scrap_pct": 1.0},
+    {"name": "Welding", "cycle_s": 90, "machines": 3, "availability_pct": 88, "scrap_pct": 2.5},
+    {"name": "Painting", "cycle_s": 120, "machines": 2, "availability_pct": 85, "scrap_pct": 3.0},
+    {"name": "Assembly", "cycle_s": 60, "machines": 4, "availability_pct": 95, "scrap_pct": 0.8},
+    {"name": "Inspection", "cycle_s": 30, "machines": 2, "availability_pct": 97, "scrap_pct": 0.2}
+  ]
+}
